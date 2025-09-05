@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>EntrenaConNosotros - Tu Entrenamiento Personalizado</title>
+    <link rel="stylesheet" href="inicio.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">EntrenaConNosotros</div>
+            <ul>
+                <li><a href="#benefits">Beneficios</a></li>
+                <li><a href="#how-it-works">Cómo Funciona</a></li>
+                <li><a href="#reservations">Reservar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Transforma Tu Cuerpo, Transforma Tu Vida</h1>
+            <p>Entrena con los mejores profesionales. Planes personalizados que se adaptan a tus objetivos y estilo de vida.</p>
+            <a href="#reservations" class="cta-button">Reserva Tu Sesión</a>
+        </div>
+    </section>
+
+    <section id="benefits" class="section">
+        <h2>¿Por Qué Entrenar Con Nosotros?</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">🏋️</div>
+                <h3>Entrenadores Certificados</h3>
+                <p>Profesionales con certificaciones internacionales y años de experiencia en el fitness.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">🎯</div>
+                <h3>Planes Personalizados</h3>
+                <p>Programas diseñados específicamente para tus objetivos, nivel y disponibilidad de tiempo.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">📊</div>
+                <h3>Seguimiento Detallado</h3>
+                <p>Monitoreo constante de tu progreso con métricas precisas y ajustes regulares.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">⭐</div>
+                <h3>Clases Exclusivas</h3>
+                <p>Acceso a entrenamientos grupales especializados y técnicas de vanguardia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="section steps">
+        <h2>Proceso Simple en 3 Pasos</h2>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Selecciona Tu Horario</h3>
+                <p>Elige el día y la hora que mejor se adapte a tu rutina diaria.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Elige Tu Entrenador</h3>
+                <p>Selecciona al profesional que mejor se ajuste a tus objetivos.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>¡Comienza a Entrenar!</h3>
+                <p>Confirma tu reserva y prepárate para alcanzar tus metas fitness.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservations" class="section reservation-section">
+        <h2>Reserva Tu Entrenamiento</h2>
+        <div class="form-container">
+            <form id="reservation-form">
+                <div class="form-group">
+                    <label for="date">Fecha del Entrenamiento:</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="time">Hora Preferida:</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Selecciona Tu Entrenador:</label>
+                    <div class="trainer-grid">
+                        <div class="trainer-card" data-trainer="Juan Pérez">
+                            <h4>Juan Pérez</h4>
+                            <p>Especialista en Fuerza</p>
+                        </div>
+                        <div class="trainer-card" data-trainer="Ana González">
+                            <h4>Ana González</h4>
+                            <p>Experta en Cardio</p>
+                        </div>
+                        <div class="trainer-card" data-trainer="Ana González">
+                            <h4>Luis González</h4>
+                            <p>Certificado ISAK 1</p>
+                        </div>
+                        <div class="trainer-card" data-trainer="Luis Martínez">
+                            <h4>Luis Martínez</h4>
+                            <p>Coach de Resistencia</p>
+                        </div>
+                    </div>
+                    <input type="hidden" id="trainer" name="trainer" required>
+                </div>
+
+                <button type="submit" class="cta-button">Confirmar Reserva</button>
+            </form>
+
+            <div id="confirmation-message" class="confirmation-message">
+                <h3>¡Reserva Confirmada!</h3>
+                <p>Te esperamos el <span id="confirmation-date"></span> a las <span id="confirmation-time"></span> con <span id="confirmation-trainer"></span>.</p>
+                <p><strong>¡Prepárate para dar lo mejor de ti!</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 EntrenaConNosotros | Todos los derechos reservados</p>
+            <div class="contact-info">
+                <p>📧 info@entrenaconnosotros.com | 📞 +1 234 567 890</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="inicio.js"></script>
+</body>
+</html>
